@@ -213,7 +213,7 @@ footer .logo{color:#f1f1ee;margin-bottom:12px}
     <li><a href="#tarifs">Tarifs</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ul>
-  <a class="btn pri" href="#tarifs">Essayer gratuitement</a>
+  <a class="btn pri" href="convertir/">Essayer gratuitement</a>
 </nav>
 </header>
 
@@ -224,7 +224,7 @@ footer .logo{color:#f1f1ee;margin-bottom:12px}
       <h1>Vos tableaux scannés deviennent des fichiers Excel propres.</h1>
       <p class="lead">Déposez une photo, une capture ou un PDF scanné. <span class="nm">Tablia</span> reconnaît le texte, reconstruit les lignes et les colonnes, et vous rend un fichier .xlsx prêt à trier, filtrer et calculer.</p>
       <div class="cta">
-        <a class="btn pri" href="#tarifs">Convertir mon premier fichier</a>
+        <a class="btn pri" href="convertir/">Convertir mon premier fichier</a>
         <a class="btn" href="#fonctionnement">Voir comment ça marche</a>
       </div>
       <p class="note">Gratuit pour commencer, sans carte bancaire.</p>
@@ -370,7 +370,7 @@ footer .logo{color:#f1f1ee;margin-bottom:12px}
     <h2>Arrêtez de recopier vos tableaux.</h2>
     <p class="lead">Déposez votre premier document et récupérez un Excel propre en moins d'une minute.</p>
     <div class="cta" style="justify-content:center">
-      <a class="btn pri" href="#tarifs">Essayer gratuitement</a>
+      <a class="btn pri" href="convertir/">Essayer gratuitement</a>
       <a class="btn" href="#faq">Lire la FAQ</a>
     </div>
   </div>
@@ -422,8 +422,8 @@ footer .logo{color:#f1f1ee;margin-bottom:12px}
   document.getElementById('tags').innerHTML = tags.map(t => `<span>${t}</span>`).join('');
 
   const sec = [
-    ['Transfert chiffré','Vos fichiers sont envoyés via une connexion HTTPS chiffrée.'],
-    ['Suppression automatique','Documents et résultats effacés de nos serveurs après 24 heures.'],
+    ['Traitement sur votre appareil','La lecture se fait dans votre navigateur : vos fichiers ne sont envoyés sur aucun serveur.'],
+    ['Rien n\'est conservé','Fermez la page et tout disparaît. Seul le fichier Excel que vous téléchargez reste chez vous.'],
     ['Aucune revente','Vos données ne sont jamais vendues ni partagées avec des tiers.'],
     ['Conforme RGPD','Traitement des données selon la réglementation européenne.']
   ];
@@ -431,7 +431,7 @@ footer .logo{color:#f1f1ee;margin-bottom:12px}
 
   const ok = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="var(--xl)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const plans = [
-    {n:'Gratuit',p:0,d:'Pour essayer et pour les besoins ponctuels.',f:['12 pages par mois','Images et PDF scannés','Export .xlsx et .csv','Suppression après 24 h'],c:'Commencer gratuitement'},
+    {n:'Gratuit',p:0,d:'Pour essayer et pour les besoins ponctuels.',f:['12 pages par mois','Images et PDF scannés','Export .xlsx et .csv','Fichiers traités sur votre appareil'],c:'Commencer gratuitement'},
     {n:'Pro',p:10,d:'Pour les indépendants et les usages réguliers.',f:['200 pages par mois','PDF multipages en une fois','Aperçu et correction des cellules','Export .xlsx et .csv','Support par e-mail'],c:'Choisir Pro',top:true},
     {n:'Business',p:20,d:'Pour les cabinets et les gros volumes.',f:['400 pages par mois','Tout ce qui est inclus dans Pro','Traitement par lots','Traitement prioritaire','Support prioritaire'],c:'Choisir Business'}
   ];
@@ -442,7 +442,7 @@ footer .logo{color:#f1f1ee;margin-bottom:12px}
         <p class="d">${p.d}</p>
         <div class="pr">${p.p} € <small>/ mois</small></div>
         <ul>${p.f.map(x=>`<li>${ok}<span>${x}</span></li>`).join('')}</ul>
-        <a class="btn${p.top?' pri':''}" href="#top">${p.c}</a>
+        <a class="btn${p.top?' pri':''}" href="convertir/">${p.c}</a>
       </div>`).join('');
 
   const qs = [
@@ -450,7 +450,7 @@ footer .logo{color:#f1f1ee;margin-bottom:12px}
     ['La conversion fonctionne-t-elle sur un scan de mauvaise qualité ?','Oui, l\'image est redressée et nettoyée avant la lecture. Plus le document est net et éclairé, meilleur est le résultat ; l\'aperçu vous permet de corriger une cellule avant de télécharger.'],
     ['Que se passe-t-il avec un tableau sur plusieurs pages ?','Vous choisissez de tout regrouper dans une seule feuille, avec un seul en-tête, ou de créer une feuille par page.'],
     ['Les nombres sont-ils utilisables dans des formules ?','Oui. Les montants, quantités et dates sont enregistrés comme des valeurs numériques et des dates Excel, pas comme du texte.'],
-    ['Mes documents sont-ils conservés ?','Non. Les fichiers déposés et les résultats sont supprimés automatiquement de nos serveurs après 24 heures.'],
+    ['Mes documents sont-ils envoyés ou conservés ?','Non. La conversion se fait entièrement dans votre navigateur : vos fichiers ne quittent pas votre appareil et rien n\'est enregistré sur un serveur.'],
     ['Puis-je annuler mon abonnement à tout moment ?','Oui, les offres payantes sont sans engagement. Vous gardez l\'accès jusqu\'à la fin de la période payée.']
   ];
   document.getElementById('qs').innerHTML = qs.map(([q,a],i) => `<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
