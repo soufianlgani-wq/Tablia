@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://soufianlgani-wq.github.io/tablia/sitemap.xml
+Sitemap: https://soufianlgani-wq.github.io/Tablia/sitemap.xml
